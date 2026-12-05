@@ -1,0 +1,97 @@
+
+---
+title: "Curriculum vitæ"
+subtitle: "Thomas Arocena"
+lang: fr
+---
+## [CV pdf (anglais)](https://thomas-arocena.github.io/cv.pdf)
+
+**Étudiant ingénieur en mathématiques | Mathématiques appliquées et recherche mathématique**
+
+[arocena.thomas@gmail.com](mailto:arocena.thomas@gmail.com) ·
+[LinkedIn](https://www.linkedin.com/in/thomas-arocena/) ·
+[GitHub](https://github.com/thomas-arocena)
+
+## Formation
+
+### Université de Lorraine — Master 2 Mathématiques fondamentales et appliquées
+
+*Nancy, France · Sept. 2026 – Août 2027*
+
+- Processus stochastiques en temps continu et calcul d'Itô
+- Processus stochastiques en temps discret
+- Théorie analytique des nombres
+- Sommes exponentielles
+- Combinatoire additive
+
+### École des Mines de Nancy — Diplôme d'ingénieur civil, spécialisation en ingénierie mathématique
+
+*Nancy, France · Sept. 2023 – Août 2027*
+
+- Statistiques en grande dimension
+- Méthodes de Monte-Carlo : fondements théoriques et approches numériques
+- Équations aux dérivées partielles : résolution analytique et numérique
+- Recherche opérationnelle et optimisation sous contraintes
+- Algorithmique et informatique
+- Apprentissage automatique et apprentissage profond
+- Physique : mécanique statistique, mécanique quantique, mécanique des milieux continus et thermodynamique
+- Économie : microéconomie, macroéconomie et économétrie du risque
+
+### Lycée Kléber — Classes préparatoires MPSI / MP*
+
+*Strasbourg, France · Sept. 2021 – Août 2023*
+
+## Expériences professionnelles et recherche
+
+### Gustave Roussy — Stage en statistique
+
+*Villejuif, France · Janv. 2026 – Mars 2026*
+
+**Comparaison de logiciels de calcul de tailles d'échantillon pour différents plans d'essais cliniques**
+
+- Développement d'une chaîne de traitement en R pour extraire et comparer les résultats de logiciels propriétaires.
+- Visualisation, analyse et interprétation des calculs de tailles d'échantillon à partir de formules statistiques et de considérations cliniques.
+- Développement d'un site interactif avec Quarto pour présenter et partager les résultats.
+
+### Spotlight Medical — Stage de recherche
+
+*Paris, France · Juin 2025 – Déc. 2025*
+
+- Réalisation d'analyses de survie sur des données cliniques en vie réelle et développement de modèles à des fins de visualisation et de prédiction.
+- Développement d'un package R et d'applications interactives avec R Shiny et golem pour la visualisation, l'analyse et la modélisation de données cliniques.
+
+## Projets
+
+### [Oncostat's SSC](https://oncostat.github.io/sample-size-comparison/)
+
+*Janv. 2026 – Mars 2026*
+
+Développement d'un site open source permettant de comparer différentes méthodes et différents logiciels de calcul de tailles d'échantillon.
+
+### [eBPF dans Lean 4](https://github.com/thomas-arocena/ebpf-formalization-lean4)
+
+*2024 · Projet étudiant*
+
+- Formalisation d'une partie du jeu d'instructions eBPF dans l'assistant de preuve Lean 4.
+- Exploration de la vérification formelle et de la démonstration de théorèmes dans le cadre d'un projet de recherche étudiant.
+
+### [TIPE 2023 — Résilience urbaine face aux inondations](https://github.com/thomas-arocena/tipe-python)
+
+*2023 · Projet étudiant*
+
+Modélisation de la résilience urbaine face aux inondations dans le cadre des travaux d'initiative personnelle encadrés (TIPE).
+
+## Compétences
+
+**Mathématiques**
+
+Probabilités, statistiques, algèbre et analyse.
+
+**Programmation et outils**
+
+Python, R, MATLAB, VBA, LaTeX, Markdown et Lean 4.
+
+**Langues**
+
+- Français : langue maternelle
+- Anglais : niveau C1

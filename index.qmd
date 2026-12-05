@@ -25,36 +25,7 @@ about:
       href: https://orcid.org/0009-0002-7014-220X
 ---
 
-Étudiant en école d'ingénieur, je m'intéresse aux mathématiques fondamentales, aux probabilités et aux statistiques, ainsi qu'à leurs applications en santé.
+Actuellement étudiant à **Mines Nancy** et à **l'Université de Lorraine**, je poursuis un double cursus en **ingénierie mathématique** et en **recherche en mathématiques fondamentales et appliquées**. Je suis à la recherche d'un stage de **M2 de recherche en mathématiques**
 
-## Formation
-
-**Faculté des Sciences et Technologies (Université de Lorraine)** — M1/M2 Mathématiques fondamentales et appliquées  
-*Sept. 2024 – Juin 2027*
-
-**Mines de Nancy** — Diplôme d'Ingénieur Civil  
-*Sept. 2023 – Juin 2027*
-
-**Lycée Kléber** — CPGE MPSI/MP\*  
-*Sept. 2021 – Juin 2023*
-
-## Expériences
-
-**Gustave Roussy** — Stagiaire en statistiques  
-*Janv. 2026 – Mars 2026*  
-Comparaison de méthodes de calcul de taille d'échantillon pour les essais cliniques. [Page du projet →](https://oncostat.github.io/sample-size-comparison/)
-
-**Spotlight Medical** — Stagiaire en Data Science   
-*Juin. 2025 – Décembre 2025*  
-Développement d'un outil de visualisation, d'analyse et de modélisation de données cliniques.
-
-**LORIA** — Projet étudiant en méthodes formelles  
-*Sept. 2024 – Juin 2025*  
-Formalisation d'eBPF en Lean 4.  
-[Répertoire du projet →](https://github.com/thomas-arocena/ebpf-formalization-lean4)
-
-## Compétences
-
-- **Langages / outils** : Python, R, LaTeX, Git
-- **Domaines** : statistiques, probabilités.
+Mon intérêt porte principalement sur les **probabilités**, les **statistiques** et les mathématiques théoriques telles que la **théorie des nombres**. J'apprécie particulièrement la rigueur du raisonnement mathématique et les liens entre les développements théoriques et leurs applications.
 

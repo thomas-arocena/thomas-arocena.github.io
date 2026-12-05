@@ -13,7 +13,8 @@ website:
     logo: man/figures/logo.png
     left:
       - href: index.qmd
-        text: Home
+        text: Accueil
+      - href: cv.qmd
         
 
 format:
