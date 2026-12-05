@@ -4,27 +4,48 @@
     "href": "index.html",
     "title": "Thomas Arocena",
     "section": "",
-    "text": "Étudiant en école d’ingénieur, je m’intéresse aux mathématiques fondamentales, aux probabilités et aux statistiques, ainsi qu’à leurs applications en santé."
+    "text": "Actuellement étudiant à Mines Nancy et à l’Université de Lorraine, je poursuis un double cursus en ingénierie mathématique et en recherche en mathématiques fondamentales et appliquées. Je suis à la recherche d’un stage de M2 de recherche en mathématiques\nMon intérêt porte principalement sur les probabilités, les statistiques et les mathématiques théoriques telles que la théorie des nombres. J’apprécie particulièrement la rigueur du raisonnement mathématique et les liens entre les développements théoriques et leurs applications."
   },
   {
-    "objectID": "index.html#formation",
-    "href": "index.html#formation",
-    "title": "Thomas Arocena",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitæ",
+    "section": "",
+    "text": "Étudiant ingénieur en mathématiques | Mathématiques appliquées et recherche mathématique\narocena.thomas@gmail.com · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "cv.html#cv-pdf-anglais",
+    "href": "cv.html#cv-pdf-anglais",
+    "title": "Curriculum vitæ",
+    "section": "",
+    "text": "Étudiant ingénieur en mathématiques | Mathématiques appliquées et recherche mathématique\narocena.thomas@gmail.com · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "cv.html#formation",
+    "href": "cv.html#formation",
+    "title": "Curriculum vitæ",
     "section": "Formation",
-    "text": "Formation\nFaculté des Sciences et Technologies (Université de Lorraine) — M1/M2 Mathématiques fondamentales et appliquées\nSept. 2024 – Juin 2027\nMines de Nancy — Diplôme d’Ingénieur Civil\nSept. 2023 – Juin 2027\nLycée Kléber — CPGE MPSI/MP*\nSept. 2021 – Juin 2023"
+    "text": "Formation\n\nUniversité de Lorraine — Master 2 Mathématiques fondamentales et appliquées\nNancy, France · Sept. 2026 – Août 2027\n\nProcessus stochastiques en temps continu et calcul d’Itô\nProcessus stochastiques en temps discret\nThéorie analytique des nombres\nSommes exponentielles\nCombinatoire additive\n\n\n\nÉcole des Mines de Nancy — Diplôme d’ingénieur civil, spécialisation en ingénierie mathématique\nNancy, France · Sept. 2023 – Août 2027\n\nStatistiques en grande dimension\nMéthodes de Monte-Carlo : fondements théoriques et approches numériques\nÉquations aux dérivées partielles : résolution analytique et numérique\nRecherche opérationnelle et optimisation sous contraintes\nAlgorithmique et informatique\nApprentissage automatique et apprentissage profond\nPhysique : mécanique statistique, mécanique quantique, mécanique des milieux continus et thermodynamique\nÉconomie : microéconomie, macroéconomie et économétrie du risque\n\n\n\nLycée Kléber — Classes préparatoires MPSI / MP*\nStrasbourg, France · Sept. 2021 – Août 2023"
   },
   {
-    "objectID": "index.html#expériences",
-    "href": "index.html#expériences",
-    "title": "Thomas Arocena",
-    "section": "Expériences",
-    "text": "Expériences\nGustave Roussy — Stagiaire en statistiques\nJanv. 2026 – Mars 2026\nComparaison de méthodes de calcul de taille d’échantillon pour les essais cliniques. Page du projet →\nSpotlight Medical — Stagiaire en Data Science\nJuin. 2025 – Décembre 2025\nDéveloppement d’un outil de visualisation, d’analyse et de modélisation de données cliniques.\nLORIA — Projet étudiant en méthodes formelles\nSept. 2024 – Juin 2025\nFormalisation d’eBPF en Lean 4.\nRépertoire du projet →"
+    "objectID": "cv.html#expériences-professionnelles-et-recherche",
+    "href": "cv.html#expériences-professionnelles-et-recherche",
+    "title": "Curriculum vitæ",
+    "section": "Expériences professionnelles et recherche",
+    "text": "Expériences professionnelles et recherche\n\nGustave Roussy — Stage en statistique\nVillejuif, France · Janv. 2026 – Mars 2026\nComparaison de logiciels de calcul de tailles d’échantillon pour différents plans d’essais cliniques\n\nDéveloppement d’une chaîne de traitement en R pour extraire et comparer les résultats de logiciels propriétaires.\nVisualisation, analyse et interprétation des calculs de tailles d’échantillon à partir de formules statistiques et de considérations cliniques.\nDéveloppement d’un site interactif avec Quarto pour présenter et partager les résultats.\n\n\n\nSpotlight Medical — Stage de recherche\nParis, France · Juin 2025 – Déc. 2025\n\nRéalisation d’analyses de survie sur des données cliniques en vie réelle et développement de modèles à des fins de visualisation et de prédiction.\nDéveloppement d’un package R et d’applications interactives avec R Shiny et golem pour la visualisation, l’analyse et la modélisation de données cliniques."
   },
   {
-    "objectID": "index.html#compétences",
-    "href": "index.html#compétences",
-    "title": "Thomas Arocena",
+    "objectID": "cv.html#projets",
+    "href": "cv.html#projets",
+    "title": "Curriculum vitæ",
+    "section": "Projets",
+    "text": "Projets\n\nOncostat’s SSC\nJanv. 2026 – Mars 2026\nDéveloppement d’un site open source permettant de comparer différentes méthodes et différents logiciels de calcul de tailles d’échantillon.\n\n\neBPF dans Lean 4\n2024 · Projet étudiant\n\nFormalisation d’une partie du jeu d’instructions eBPF dans l’assistant de preuve Lean 4.\nExploration de la vérification formelle et de la démonstration de théorèmes dans le cadre d’un projet de recherche étudiant.\n\n\n\nTIPE 2023 — Résilience urbaine face aux inondations\n2023 · Projet étudiant\nModélisation de la résilience urbaine face aux inondations dans le cadre des travaux d’initiative personnelle encadrés (TIPE)."
+  },
+  {
+    "objectID": "cv.html#compétences",
+    "href": "cv.html#compétences",
+    "title": "Curriculum vitæ",
     "section": "Compétences",
-    "text": "Compétences\n\nLangages / outils : Python, R, LaTeX, Git\nDomaines : statistiques, probabilités."
+    "text": "Compétences\nMathématiques\nProbabilités, statistiques, algèbre et analyse.\nProgrammation et outils\nPython, R, MATLAB, VBA, LaTeX, Markdown et Lean 4.\nLangues\n\nFrançais : langue maternelle\nAnglais : niveau C1"
   }
 ]
